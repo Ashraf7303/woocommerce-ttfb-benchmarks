@@ -1,0 +1,8 @@
+provider,plan,category,ttfb_ms,basis,status,methodology_notes
+Cloudways,Autonomous / DO 4GB,Managed Cloud,145,Production benchmark set,Recommended Infrastructure,Dedicated PHP-FPM workers + Redis object cache
+InterServer,Standard Shared,Shared,162,50+ measurement runs,Tested Partner,Price-lock guarantee; LiteSpeed Enterprise stack
+Kinsta,Standard Managed WP,Managed Cloud,180,Production benchmark set,Benchmark,Google Cloud C2 machines + persistent object caching
+Hostinger,Premium Shared,Shared,210,Independent standardized test,Benchmark,LiteSpeed cache; Singapore/US nodes
+SiteGround,StartUp Shared,Shared,263,Independent standardized test,Benchmark,Custom Nginx-based dynamic cache
+Bluehost,Basic Shared,Shared,499,Independent standardized test,Benchmark,Apache/cPanel shared tenant pool
+GoDaddy,Standard Shared,Shared,719,Independent standardized test,Benchmark,Apache shared tenant pool

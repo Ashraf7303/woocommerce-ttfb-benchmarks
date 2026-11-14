@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-08-27",
+  "period": "January 2026 - August 2026",
+  "method": "3-sample averaged cache-busted HTTP GET. Sample 1 discarded for DNS/TCP/TLS warm-up; samples 2-3 averaged. Measurements are point-in-time and network-dependent.",
+  "note": "All figures are research estimates from FutureStack's own measurement set and the hosting providers' published pricing. They are directional, not guarantees. Reproduce any figure free at https://futurestk.online/isyourtoolslow.html",
+  "providers": [
+    {
+      "name": "InterServer",
+      "plan": "Standard Shared (price-lock)",
+      "category": "shared",
+      "ttfbMs": 162,
+      "basis": "50+ measurement runs, Jan-Aug 2026 benchmark set",
+      "status": "affiliate-partner",
+      "sourcePage": "/transparency.html"
+    },
+    {
+      "name": "Hostinger",
+      "plan": "Premium Shared",
+      "category": "shared",
+      "ttfbMs": 210,
+      "basis": "independent standardized test",
+      "status": "non-partner",
+      "sourcePage": "/hostinger-real-cost.html"
+    },
+    {
+      "name": "SiteGround",
+      "plan": "StartUp Shared",
+      "category": "shared",
+      "ttfbMs": 263,
+      "basis": "independent standardized test",
+      "status": "non-partner",
+      "sourcePage": "/hosting-renewal-prices.html"
+    },
+    {
+      "name": "Bluehost",
+      "plan": "Basic Shared",
+      "category": "shared",
+      "ttfbMs": 499,
+      "basis": "independent standardized test",
+      "status": "non-partner",
+      "sourcePage": "/bluehost-real-cost.html"
+    },
+    {
+      "name": "GoDaddy",
+      "plan": "Shared",
+      "category": "shared",
+      "ttfbMs": 719,
+      "basis": "independent standardized test",
+      "status": "non-partner",
+      "sourcePage": "/hosting-renewal-prices.html"
+    }
+  ],
+  "industries": [
+    { "id": "finance",    "label": "Finance / Fintech",    "avg": 312, "top25": 148 },
+    { "id": "saas",       "label": "SaaS / Software",       "avg": 418, "top25": 190 },
+    { "id": "media",      "label": "Media / Publishing",    "avg": 502, "top25": 218 },
+    { "id": "education",  "label": "Education",             "avg": 568, "top25": 234 },
+    { "id": "realestate", "label": "Real Estate",           "avg": 634, "top25": 280 },
+    { "id": "ecommerce",  "label": "Ecommerce",             "avg": 780, "top25": 310 },
+    { "id": "healthcare", "label": "Healthcare",            "avg": 824, "top25": 344 },
+    { "id": "agency",     "label": "Agency / Services",     "avg": 897, "top25": 390 }
+  ],
+  "baselines": {
+    "optimalTTFBMs": 162,
+    "conversionBaselineMs": 200,
+    "conversionDropPer100Ms": 0.004,
+    "maxConversionDrop": 0.4,
+    "bounceIncreasePer100Ms": 0.01,
+    "maxBounceIncrease": 0.35
+  }
+}

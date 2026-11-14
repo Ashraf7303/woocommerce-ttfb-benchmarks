@@ -1,0 +1,9 @@
+industry_id,industry_name,median_ttfb_ms,top_25_percentile_ms,sample_size,primary_latency_cause
+finance,Finance / Fintech,312,148,85,Strict API authentication & regulatory compliance headers
+saas,SaaS / Software,418,190,140,Dynamic session verification & user authorization
+media,Media / Publishing,502,218,220,Ad-tech tag managers & dynamic paywalls
+education,Education / LMS,568,234,95,Database course progress queries & session locks
+realestate,Real Estate / IDX,634,280,110,External MLS/IDX database sync queries
+ecommerce,E-Commerce / WooCommerce,780,310,350,Cart session bypass & unindexed database transients
+healthcare,Healthcare / Telehealth,824,344,75,HIPAA compliance logging & secure patient portals
+agency,Agency / Professional Services,897,390,180,Heavy visual builders (Elementor/Divi) & unoptimized fonts
