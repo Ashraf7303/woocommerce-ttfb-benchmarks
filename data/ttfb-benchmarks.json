@@ -1,18 +1,24 @@
 {
   "schemaVersion": "1.0",
   "generatedAt": "2026-08-27",
+  "pricingCheckedAt": "2026-12-04",
   "period": "January 2026 - August 2026",
   "method": "3-sample averaged cache-busted HTTP GET. Sample 1 discarded for DNS/TCP/TLS warm-up; samples 2-3 averaged. Measurements are point-in-time and network-dependent.",
-  "note": "All figures are research estimates from FutureStack's own measurement set and the hosting providers' published pricing. They are directional, not guarantees. Reproduce any figure free at https://futurestk.online/isyourtoolslow.html",
+  "note": "All figures are research estimates from FutureStack's own measurement set and the hosting providers' published pricing. They are directional, not guarantees. Reproduce any figure free at https://futurestk.online/revenue-leak-detector.html",
   "providers": [
     {
       "name": "InterServer",
-      "plan": "Standard Shared (price-lock)",
+      "plan": "Standard Shared",
       "category": "shared",
       "ttfbMs": 162,
       "basis": "50+ measurement runs, Jan-Aug 2026 benchmark set",
       "status": "affiliate-partner",
-      "sourcePage": "/transparency.html"
+      "sourcePage": "/transparency",
+      "introMonthly": 2.50,
+      "introMonths": 1,
+      "renewalMonthly": 7.00,
+      "threeYearTotal": 247.50,
+      "fiveYearTotal": 415.50
     },
     {
       "name": "Hostinger",
@@ -21,25 +27,38 @@
       "ttfbMs": 210,
       "basis": "independent standardized test",
       "status": "non-partner",
-      "sourcePage": "/hostinger-real-cost.html"
-    },
-    {
-      "name": "SiteGround",
+      "status": "non-partner",
+      "sourcePage": "/hosting-renewal-prices.html",
+      "introMonthly": 1.99,
+      "introMonths": 12,
+      "renewalMonthly": 10.99,
+      "threeYearTotal": 287.64,
+      "fiveYearTotal": 551.40
       "plan": "StartUp Shared",
       "category": "shared",
       "ttfbMs": 263,
       "basis": "independent standardized test",
       "status": "non-partner",
-      "sourcePage": "/hosting-renewal-prices.html"
+      "sourcePage": "/hosting-renewal-prices.html",
+      "introMonthly": 2.99,
+      "introMonths": 12,
+      "renewalMonthly": 17.99,
+      "threeYearTotal": 467.64,
+      "fiveYearTotal": 899.40
     },
     {
       "name": "Bluehost",
-      "plan": "Basic Shared",
+      "plan": "Starter Shared",
       "category": "shared",
       "ttfbMs": 499,
       "basis": "independent standardized test",
       "status": "non-partner",
-      "sourcePage": "/bluehost-real-cost.html"
+      "sourcePage": "/hosting-renewal-prices.html",
+      "introMonthly": 4.24,
+      "introMonths": 12,
+      "renewalMonthly": 11.99,
+      "threeYearTotal": 338.64,
+      "fiveYearTotal": 626.40
     },
     {
       "name": "GoDaddy",
@@ -48,7 +67,12 @@
       "ttfbMs": 719,
       "basis": "independent standardized test",
       "status": "non-partner",
-      "sourcePage": "/hosting-renewal-prices.html"
+      "sourcePage": "/hosting-renewal-prices.html",
+      "introMonthly": 6.99,
+      "introMonths": 12,
+      "renewalMonthly": 11.99,
+      "threeYearTotal": 371.64,
+      "fiveYearTotal": 659.40
     }
   ],
   "industries": [
